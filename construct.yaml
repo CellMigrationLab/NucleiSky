@@ -1,12 +1,12 @@
 name: NucleiSky
-version: 0.1.7
+version: 0.1.8
 environment_file: environment.yaml
 installer_type: all
 license_file: LICENSE
 welcome_image: app/logo/Gemini_Generated_Image_fga0qrfga0qrfga0.png
 header_image: app/logo/Gemini_Generated_Image_27i68r27i68r27i6.png
 icon_image: app/logo/Gemini_Generated_Image_kc5ezfkc5ezfkc5e.png
-conclusion_text: Thank you! You have successfully installed NucleiSky 0.1.7.
+conclusion_text: Thank you! You have successfully installed NucleiSky 0.1.8.
 keep_pkgs: false
 register_python: false
 initialize_conda: false
@@ -33,6 +33,7 @@ extra_files:
 - notebooks/notebook_latest_versions.yaml: NucleiSky/notebook_latest_versions.yaml
 - requirements.lock.txt: NucleiSky/requirements.lock.txt
 - requirements.txt: NucleiSky/requirements.txt
+- requirements_gpu.lock.txt: NucleiSky/requirements_gpu.lock.txt
 - requirements_gpu.txt: NucleiSky/requirements_gpu.txt
 - setup.py: NucleiSky/setup.py
 - src/nucleisky/__init__.py: NucleiSky/src/nucleisky/__init__.py
