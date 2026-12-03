@@ -10,7 +10,7 @@ dependencies:
 - scikit-image==0.26.0
 - pandas==2.2.2
 - networkx==3.6.1
-- numba==0.60.0
+- numba==0.62.1
 - cellpose==4.1.1
 - simpleitk==2.5.5
 - instanseg-torch==0.1.1
